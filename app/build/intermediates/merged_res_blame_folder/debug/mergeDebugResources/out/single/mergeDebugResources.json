@@ -1,0 +1,182 @@
+[
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_handshake.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_handshake.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_filter.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_filter.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_dashboard.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/layout_activity_world_map.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/layout/activity_world_map.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_coronavirus.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_coronavirus.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/layout_activity_dashboard.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/layout_item_policy.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/layout/item_policy.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_map.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_map.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/layout_fragment_intel_log.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/layout/fragment_intel_log.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/layout_fragment_policy.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/layout/fragment_policy.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_warning.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_warning.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_bolt.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_bolt.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_bg_pulse_circle.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/bg_pulse_circle.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_intel.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_intel.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_globe.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_globe.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/color_nav_selector.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/color/nav_selector.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_account_balance.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_account_balance.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/xml_backup_rules.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_vaccines.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_vaccines.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/layout_activity_policy.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/layout/activity_policy.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/menu_bottom_nav.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/menu/bottom_nav.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_policy.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_policy.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_peace.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_peace.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/layout_fragment_world_map.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/layout/fragment_world_map.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/layout_fragment_dashboard.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/layout_activity_main.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/layout_activity_intel_log.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/layout/activity_intel_log.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_ic_eco.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/ic_eco.xml"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.globalcrisismanager.app-debug-33:/drawable_bg_icon_circle.xml.flat",
+        "source": "com.example.globalcrisismanager.app-main-35:/drawable/bg_icon_circle.xml"
+    }
+]

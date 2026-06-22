@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FFF8F9FE</color>
+    <color name="error">#FFBA1A1A</color>
+    <color name="error_container">#FFFFDAD6</color>
+    <color name="inverse_on_surface">#FFF0F0F5</color>
+    <color name="inverse_primary">#FFADC6FF</color>
+    <color name="inverse_surface">#FF2E3134</color>
+    <color name="nav_selected">#FF0058BC</color>
+    <color name="nav_unselected">#FF727785</color>
+    <color name="on_background">#FF191C1F</color>
+    <color name="on_error">#FFFFFFFF</color>
+    <color name="on_error_container">#FF93000A</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="on_primary_container">#FFFEFCFF</color>
+    <color name="on_primary_fixed">#FF001A41</color>
+    <color name="on_primary_fixed_variant">#FF004493</color>
+    <color name="on_secondary">#FFFFFFFF</color>
+    <color name="on_secondary_container">#FF003372</color>
+    <color name="on_secondary_fixed">#FF001A41</color>
+    <color name="on_secondary_fixed_variant">#FF004493</color>
+    <color name="on_surface">#FF191C1F</color>
+    <color name="on_surface_variant">#FF414754</color>
+    <color name="on_tertiary">#FFFFFFFF</color>
+    <color name="on_tertiary_container">#FFFFFFFF</color>
+    <color name="on_tertiary_fixed">#FF410004</color>
+    <color name="on_tertiary_fixed_variant">#FF930014</color>
+    <color name="outline">#FF727785</color>
+    <color name="outline_variant">#FFC1C6D6</color>
+    <color name="primary">#FF0058BC</color>
+    <color name="primary_container">#FF0070EB</color>
+    <color name="primary_fixed">#FFD8E2FF</color>
+    <color name="primary_fixed_dim">#FFADC6FF</color>
+    <color name="secondary">#FF185BB9</color>
+    <color name="secondary_container">#FF689DFE</color>
+    <color name="secondary_fixed">#FFD8E2FF</color>
+    <color name="secondary_fixed_dim">#FFADC6FF</color>
+    <color name="status_critical_bg">#1ABA1A1A</color>
+    <color name="status_safe_bg">#1A2E7D32</color>
+    <color name="status_safe_text">#FF2E7D32</color>
+    <color name="status_warning_bg">#1AF0A500</color>
+    <color name="status_warning_text">#FFF0A500</color>
+    <color name="surface">#FFF8F9FE</color>
+    <color name="surface_bright">#FFF8F9FE</color>
+    <color name="surface_container">#FFEDEEF2</color>
+    <color name="surface_container_high">#FFE7E8EC</color>
+    <color name="surface_container_highest">#FFE1E2E7</color>
+    <color name="surface_container_low">#FFF3F3F8</color>
+    <color name="surface_container_lowest">#FFFFFFFF</color>
+    <color name="surface_dim">#FFD9DADE</color>
+    <color name="surface_tint">#FF005BC0</color>
+    <color name="surface_variant">#FFE1E2E7</color>
+    <color name="tertiary">#FFBB001D</color>
+    <color name="tertiary_container">#FFE22430</color>
+    <color name="tertiary_fixed">#FFFFDAD7</color>
+    <color name="tertiary_fixed_dim">#FFFFB3AE</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+    <string name="active_directives">Active Directives</string>
+    <string name="app_name">STRAT-COM GLOBAL</string>
+    <string name="authorize_deployment">AUTHORIZE DEPLOYMENT</string>
+    <string name="available_funds_label">AVAILABLE FUNDS</string>
+    <string name="available_policies">AVAILABLE POLICIES</string>
+    <string name="cd_bank_icon">Account balance icon</string>
+    <string name="cd_eco_icon">Ecology policy icon</string>
+    <string name="cd_globe_icon">Global navigation icon</string>
+    <string name="cd_handshake_icon">Trade agreement icon</string>
+    <string name="cd_map_placeholder">World crisis map</string>
+    <string name="cd_peace_icon">Peace initiative icon</string>
+    <string name="cd_vaccine_icon">Vaccination policy icon</string>
+    <string name="cd_warning_icon">Crisis warning icon</string>
+    <string name="co2_label">CO2 LEVEL</string>
+    <string name="crisis_level">CRISIS LEVEL: 4</string>
+    <string name="critical_needs">Critical Needs</string>
+    <string name="deploy_icon">Bolt</string>
+    <string name="directive_text">Immediate ecological intervention required. Carbon output exceeding regional limits. Recommend initiating Clean Energy Subsidies.</string>
+    <string name="econ_stat">Econ</string>
+    <string name="filter">Filter</string>
+    <string name="filter_all">Filter: All Threats</string>
+    <string name="filter_eco">Filter: Ecological</string>
+    <string name="filter_econ">Filter: Economic</string>
+    <string name="funds_amount">$100M</string>
+    <string name="funds_label">FUNDS</string>
+    <string name="gauge_32">32%</string>
+    <string name="gauge_54">54%</string>
+    <string name="gauge_65">65%</string>
+    <string name="gauge_88">88%</string>
+    <string name="global_resilience_score">Global Resilience Score</string>
+    <string name="global_threat_overview">Global Threat Overview</string>
+    <string name="health_stat">Health</string>
+    <string name="intel_crisis_log">Intel and Crisis Log</string>
+    <string name="live_updates">LIVE</string>
+    <string name="map_subtitle">Global situational intelligence overview</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_intel">Intel Log</string>
+    <string name="nav_map">World Map</string>
+    <string name="nav_policy">Policy</string>
+    <string name="news_feed">News Feed and Event Log</string>
+    <string name="north_america">North America</string>
+    <string name="pathogen_date">OCT 24, 2025</string>
+    <string name="pathogen_desc">Anomalous biological indicators reported in major transit hubs. Risk level elevated to critical.</string>
+    <string name="pathogen_title">New Pathogen Strain Detected</string>
+    <string name="policy_green_cost">-$30M</string>
+    <string name="policy_green_desc">Subsidize renewable infrastructure</string>
+    <string name="policy_green_title">Green Investment</string>
+    <string name="policy_peace_cost">-$25M</string>
+    <string name="policy_peace_desc">Mediate regional conflict zones</string>
+    <string name="policy_peace_title">Peace Initiative</string>
+    <string name="policy_trade_cost">-$45M</string>
+    <string name="policy_trade_desc">Open new supply chain corridors</string>
+    <string name="policy_trade_title">Trade Agreement</string>
+    <string name="policy_vaccine_cost">-$15M</string>
+    <string name="policy_vaccine_desc">Accelerate regional rollout program</string>
+    <string name="policy_vaccine_title">Vaccination Drive</string>
+    <string name="projection_title">10-Year Projection Trend</string>
+    <string name="resilience_78">78%</string>
+    <string name="resilience_desc">System operational. Minor disruptions detected in localized sectors.</string>
+    <string name="resilience_stable">Stable</string>
+    <string name="strategic_world_map">Strategic World Map</string>
+    <string name="tab_economy">Economy</string>
+    <string name="tab_environment">Environment</string>
+    <string name="tab_resources">Resources</string>
+    <string name="tab_stability">Stability</string>
+    <string name="year_label">YEAR</string>
+    <style name="Style.StratCom.Button.Critical" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">@color/tertiary_container</item>
+        <item name="android:textColor">@color/on_tertiary</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Style.StratCom.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/on_primary</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="Style.StratCom.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/surface_container_lowest</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardCornerRadius">8dp</item>
+        <item name="strokeColor">@color/outline_variant</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+    <style name="Style.StratCom.PolicyCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/surface_container_lowest</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardCornerRadius">8dp</item>
+        <item name="strokeColor">@color/outline_variant</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="rippleColor">@color/surface_container_low</item>
+    </style>
+    <style name="TextAppearance.StratCom.BodyMd" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/on_surface_variant</item>
+    </style>
+    <style name="TextAppearance.StratCom.DisplayLg" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+    <style name="TextAppearance.StratCom.HeadlineMd" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+    <style name="TextAppearance.StratCom.HeadlineSm" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+    <style name="TextAppearance.StratCom.LabelMd" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+    <style name="TextAppearance.StratCom.LabelSm" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/on_surface_variant</item>
+    </style>
+    <style name="Theme.StratComGlobal" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_secondary_container</item>
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/tertiary_container</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorErrorContainer">@color/error_container</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="android:navigationBarColor">@color/surface_container_lowest</item>
+        <item name="android:statusBarColor">@color/surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
